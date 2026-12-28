@@ -4,7 +4,7 @@ Play **Five Nights at Freddy's 2**, the chronologically first game in the origin
 
 I originally created it to port HD textures into the game (AI Upscaled using my GPU, no water was harmed except the water I consumed.), without the memory limits in Clickteam Fusion. After a long time analyzing and coding, I decided to polish it into a full multi-language remaster including 9 languages, accessibility options, optional fixes for bugs that were in the original game, an uncapped "True 20" mode, and many improvements while keeping the EXACT feel of the original game. THERE'S EVEN SUBTITLES FOR THE NIGHT CALLS. it was really hard so please acknowledge it :(
 
-**IMPORTANT:** The full game requires **Five Nights at Freddy's 2** owned and installed on Steam. Please support Scott Cawthon.
+**IMPORTANT:** The full game requires **Five Nights at Freddy's 2** owned and installed on Steam. Please support Scott Cawthon. A Demo is available for players who don't own the full game. The demo does not include any more than the original game's Demo. Save data does ***not*** transfer over. No additional download required for the Demo.
 
 ---
 
