@@ -1,3 +1,5 @@
+![banner](https://img.itch.zone/aW1nLzM1MTM2MDExLnBuZw==/original/DImm2i.png)
+
 Play **Five Nights at Freddy's 2**, the chronologically first game in the original saga (if you don't include Five Nights at Freddy's 4 minigames), ported from the ground up in Unity by me, **PixelKirbyPlush**, a lifelong fan of FNaF dedicated to giving the game a new lens.
 
 I originally created it to port HD textures into the game (AI Upscaled using my GPU, no water was harmed except the water I consumed.), without the memory limits in Clickteam Fusion. After a long time analyzing and coding, I decided to polish it into a full multi-language remaster including 9 languages, accessibility options, optional fixes for bugs that were in the original game, an uncapped "True 20" mode, and many improvements while keeping the EXACT feel of the original game. THERE'S EVEN SUBTITLES FOR THE NIGHT CALLS. it was really hard so please acknowledge it :(
